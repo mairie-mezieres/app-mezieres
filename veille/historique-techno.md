@@ -1,3 +1,9 @@
+## 2026-11-30
+- Node.js : versions corrigées 26.13.1, 24.22.3, 22.23.5, Node 20 sans correctif (mise à jour, 11 nov 2026) — https://braindetox.kr/en/posts/nodejs_security_release_2026_11.html
+- Chrome 157.0.8103.78/.79, 83 correctifs dont 5 critiques (11 nov 2026) — https://borncity.com/news/chrome-notfallupdate-google-schliesst-83-schwachstellen-fuenf-davon-kritisch/
+- [reco] Vérifier la version de Node du backend (hors Node 20)
+- [reco] Mettre à jour Chrome 157.0.8103.78+ sur les postes d'administration
+
 ## 2026-11-23
 - Playwright 1.65.0, Node 20 plus testé (5 nov 2026) — https://javascript.plainenglish.io/playwright-1-65-is-here-what-qa-engineers-need-to-know-before-upgrading-df96aa8be121
 - Sentry @sentry/node 11.12/11.13 (nov 2026) — https://newreleases.io/project/npm/@sentry/node/release/11.13.0
@@ -156,11 +162,3 @@
 - [reco] Migrer du mode fast Opus 4.7 vers Opus 4.8 avant le 24 juillet 2026
 - [reco] Lire l'article Colysée Média sur la préparation RGAA du site communal
 - [reco] Suivre l'annonce du nouveau modèle open-weight Mistral pour option IA souveraine future
-
-## 2026-07-13
-- Node.js security release 18 juin 2026 (12 CVE, 2 haute sévérité) — https://nodejs.org/en/blog/vulnerability/june-2026-security-releases
-- npm v12 bloque les scripts d'installation par défaut (8 juillet 2026) — https://thehackernews.com/2026/07/npm-12-disables-install-scripts-by.html
-- [reco] Mettre à jour Node.js vers versions patchées (22.23.0/24.17.0/26.3.1)
-- [reco] Vérifier compatibilité npm v12 (scripts d'installation bloqués)
-- [reco] Passer actions/checkout à v7
-
