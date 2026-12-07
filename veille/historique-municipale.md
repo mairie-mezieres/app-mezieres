@@ -17,6 +17,12 @@ une ligne que l'on souhaite voir re-signaler le mois suivant.
 
 <!-- Les sections datées sont ajoutées ci-dessous, la plus récente en tête. -->
 
+## 2026-12-07
+
+- [action] Fonds vert 2026 — dépôt des dossiers jusqu'au 31/12/2026 (mise à jour : moins d'un mois) — https://aides-territoires.beta.gouv.fr/programmes/fonds-vert/
+- [surveiller] Projet de loi (sept. 2026) : PCS obligatoire dans toutes les communes — https://www.maire-info.com/imprimer2.php?param=31060
+- [surveiller] Troisième méga-décret de simplification des normes (JO du 25/11/2026) — https://www.maire-info.com/imprimer2.php?param=31324
+
 ## 2026-11-02
 
 - [action] Plan communal de sauvegarde (PCS) — échéance loi Matras 26/11/2026 (mise à jour) — https://www.loiret.gouv.fr/Actions-de-l-Etat/Securite-et-risques/Securite-civile-risques-et-protection-des-populations/Prevention-et-gestion-des-risques/Plans-communaux-et-intercommunaux-de-sauvegarde-PCS-et-PiCS
