@@ -1,8 +1,18 @@
+## 2026-12-07
+- Node.js : nouvelles versions annoncées le 9 déc 2026 ou peu après (2 déc 2026) — https://openwall.com/lists/oss-security/2026/12/02/2
+- Chrome 158.0.8127.107/.108, 229 correctifs dont 21 critiques (1er déc 2026) — https://www.malwarebytes.com/?p=494266
+- Baromètre Cybermalveillance/AMF 2026 : 59 % des communes insuffisamment préparées (fin nov 2026) — https://www.banquedesterritoires.fr/salon-des-maires-cybersecurite-la-prise-de-conscience-des-petites-communes-progresse-les-actes
+- [reco] Planifier la mise à jour Node.js du 9 déc
+- [reco] Mettre à jour Chrome 158 sur les postes d'administration
+- [reco] Relayer le baromètre cyber à la mairie
+
+
 ## 2026-11-30
 - Node.js : versions corrigées 26.13.1, 24.22.3, 22.23.5, Node 20 sans correctif (mise à jour, 11 nov 2026) — https://braindetox.kr/en/posts/nodejs_security_release_2026_11.html
 - Chrome 157.0.8103.78/.79, 83 correctifs dont 5 critiques (11 nov 2026) — https://borncity.com/news/chrome-notfallupdate-google-schliesst-83-schwachstellen-fuenf-davon-kritisch/
 - [reco] Vérifier la version de Node du backend (hors Node 20)
 - [reco] Mettre à jour Chrome 157.0.8103.78+ sur les postes d'administration
+
 
 ## 2026-11-23
 - Playwright 1.65.0, Node 20 plus testé (5 nov 2026) — https://javascript.plainenglish.io/playwright-1-65-is-here-what-qa-engineers-need-to-know-before-upgrading-df96aa8be121
@@ -11,6 +21,7 @@
 - Ivanti ALE-013 : IOC ajoutés le 5 nov (mise à jour) — https://ayinedjimi-consultants.fr/news/ivanti-connect-secure-certfr-2026-ale-013
 - [reco] Passer à Playwright 1.65 et vérifier Node 22/24/26 en CI
 - [reco] Relayer les sanctions CNIL à la mairie
+
 
 ## 2026-11-16
 - Node.js : versions de sécurité 22/24/26, gravité HIGH (4-11 nov 2026) — https://www.openwall.com/lists/oss-security/2026/11/11/25
@@ -22,6 +33,7 @@
 - [reco] Vérifier qu'aucun prestataire n'utilise Ivanti Connect Secure
 - [reco] Relayer le cas Chambourcy à la mairie
 
+
 ## 2026-10-05
 - Chrome 154.0.8037.97/.98 en canal stable (1er oct 2026) — https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop.html
 - Cyberattaque Atexo et Docaposte (région Hauts-de-France), données de 700 000 personnes revendiquées (3 oct 2026) — https://france3-regions.franceinfo.fr/hauts-de-france/nord-0/la-region-hauts-de-france-victime-d-une-cyberattaque-des-noms-prenoms-adresses-electroniques-et-potentiellement-des-rib-parmi-les-donnees-volees-3427614.html
@@ -29,6 +41,7 @@
 - [reco] Mettre à jour Chrome vers 154.0.8037.97+ sur les postes d'administration MAT
 - [reco] Vérifier qu'aucun prestataire n'utilise un FortiMail vulnérable
 - [reco] Recenser les données confiées aux prestataires de MAT et leur plan de crise
+
 
 ## 2026-09-28
 - Chrome 153.0.8010.47/.48, 42 correctifs dont 3 failles critiques use-after-free (17 sept 2026) — https://cybersecuritynews.com/google-chrome-fixes-42-flaws/
@@ -45,6 +58,7 @@
 - [reco] Vérifier qu'aucun prestataire de la mairie n'utilise un boîtier Citrix NetScaler vulnérable (CERTFR-ALE-011)
 - [reco] Se renseigner sur l'offre IA managée souveraine Numspot × Mistral
 
+
 ## 2026-09-21
 - GitHub Actions : runner Ubuntu 26.04 en disponibilité générale, bascule ubuntu-latest 19 oct-19 nov 2026 (17 sept 2026) — https://github.blog/changelog/2026-09-17-ubuntu-26-generally-available-and-latest-migration/
 - Render.com : services Workflows décrits dans les Blueprints (16 sept 2026) — https://render.com/changelog
@@ -60,6 +74,7 @@
 - [reco] Anticiper la bascule ubuntu-latest vers Ubuntu 26.04 sur les workflows GitHub Actions
 - [reco] Suivre la bêta de compaction de conversation de l'API Messages Anthropic pour le fallback Claude
 
+
 ## 2026-09-14
 - Chrome 153.0.8010.36/.37, 7e zero-day V8 actif de 2026, CVE-2026-87491, 230 correctifs (8 sept 2026) — https://thehackernews.com/2026/09/chrome-v8-zero-day-exploited-in-wild.html
 - Mistral AI : levée de 3 Md€ en série D, valorisation >21 Md€, menée par Samsung (8 sept 2026) — https://techcrunch.com/2026/09/08/mistral-raises-e3b-as-sovereign-ai-becomes-big-business/
@@ -73,6 +88,7 @@
 - [reco] Relire les mesures de défense du backend MAT à la lumière du cas de Joigny
 - [reco] Relayer la consultation citoyenne « Vieillir en France » auprès des séniors avant le 20 septembre
 - [reco] Suivre l'impact de la levée de fonds Mistral sur les tarifs/capacités de l'API du chatbot MAT
+
 
 ## 2026-09-07
 - Chrome 152.0.7977.82/.83, zero-day V8 activement exploité CVE-2026-85046, ajouté au KEV CISA (3-4 sept 2026) — https://thehackernews.com/2026/09/google-releases-chrome-update-to-patch.html
@@ -90,6 +106,7 @@
 - [reco] Auditer le stockage des mots de passe côté backend/Redis de MAT suite à la fuite AMF
 - [reco] Mettre à jour Playwright vers 1.63.0
 - [reco] Vérifier le comportement de télémétrie du CLI Render (activée par défaut depuis v2.26.0)
+
 
 ## 2026-08-31
 - Chrome 152 (152.0.7977.64/.65), 327 correctifs dont CVE-2026-79282 (évasion bac à sable ANGLE, critique) (26 août 2026) — https://www.malwarebytes.com/blog/bugs/2026/08/update-chrome-before-you-browse-again
@@ -109,6 +126,7 @@
 - [reco] Sensibiliser les agents municipaux à la vigilance données personnelles suite au cas Gagny
 - [reco] Suivre l'entrée en application de l'article 50 de l'AI Act européen pour l'usage de Mistral AI
 
+
 ## 2026-08-24
 - Attaque supply-chain npm keyv/cacheable/flat-cache/file-entry-cache, ver auto-propagé (4 août 2026, relayé CERT-FR ACT-034 le 10 août, MàJ 17 août) — https://www.cert.ssi.gouv.fr/actualite/CERTFR-2026-ACT-034/
 - Chrome 151 : correctifs critiques d'évasion de bac à sable (18-20 août 2026) — https://www.techtimes.com/articles/324984/20260819/chrome-update-patches-two-sandbox-escape-flaws-codex-security-gets-first-browser-credit.htm
@@ -126,6 +144,7 @@
 - [reco] Mettre à jour Playwright vers 1.62.1
 - [reco] Vérifier l'absence de Claude Opus 4.1 dans le code du fallback IA
 - [reco] Renforcer la sensibilisation hameçonnage/sauvegardes suite à la revendication Rinxent
+
 
 ## 2026-07-27
 - Node.js security release 27 juillet 2026, sévérité HIGH (22.x/24.x/26.x) — https://nodejs.org/en/blog/vulnerability/july-2026-security-releases
@@ -145,20 +164,3 @@
 - [reco] Tester la PWA MAT sur iOS 26.6 et avec le dernier Chrome 150 corrigé
 - [reco] S'inspirer du dispositif « Questions au Gouvernement » d'Agora pour le module Idées de MAT
 - [reco] Vérifier la procédure de sauvegarde/restauration du backend et Redis à la lumière du cas Drancy
-
-## 2026-07-20
-- actions/checkout v7 blocage pwn-request désormais actif au 20 juillet 2026 (échéance repoussée du 16 au 20 juillet) — https://github.blog/changelog/2026-06-18-safer-pull_request_target-defaults-for-github-actions-checkout/
-- Render.com : outil MCP trigger_deploy (17 juillet 2026) — https://render.com/changelog
-- Render.com : OIDC AWS en disponibilité générale pour workspaces Pro+ (15 juillet 2026) — https://render.com/changelog
-- Anthropic : Admin API bêta gestion des membres Claude Enterprise (14 juillet 2026) — https://platform.claude.com/docs/en/release-notes/overview
-- Anthropic : mode fast Claude Opus 4.7 déprécié, suppression le 24 juillet 2026 (annoncé 25 juin 2026) — https://platform.claude.com/docs/en/release-notes/overview
-- Mistral AI : nouveau modèle open-weight en accès anticipé (~6 juillet 2026) — https://www.techtimes.com/articles/319798/20260706/mistral-ai-targets-frontier-gap-open-weight-model-entering-july-early-access.htm
-- Chrome 150 (stable 30 juin 2026) : 382 correctifs de sécurité dont 15 critiques — https://www.malwarebytes.com/blog/bugs/2026/07/chrome-needs-another-whopper-update-to-fix-382-security-fixes
-- Article Colysée Média : préparer son site communal au RGAA (10 juillet 2026) — https://www.colysee.net/2026/07/10/votre-site-internet-communal-est-il-pret-pour-les-nouvelles-exigences-daccessibilite/
-- Alerte CERT-FR CERTFR-2026-ALE-006 : failles critiques SonicWall SMA1000 activement exploitées (15 juillet 2026) — https://www.cert.ssi.gouv.fr/alerte/CERTFR-2026-ALE-006/
-- Bulletin CERT-FR CERTFR-2026-ACT-030 (13 juillet 2026) — https://www.cert.ssi.gouv.fr/actualite/CERTFR-2026-ACT-030
-- [reco] Vérifier compatibilité workflows GitHub Actions avec blocage pwn-request désormais actif
-- [reco] Vérifier/patcher tout boîtier SonicWall SMA1000 utilisé par un prestataire de la mairie
-- [reco] Migrer du mode fast Opus 4.7 vers Opus 4.8 avant le 24 juillet 2026
-- [reco] Lire l'article Colysée Média sur la préparation RGAA du site communal
-- [reco] Suivre l'annonce du nouveau modèle open-weight Mistral pour option IA souveraine future
