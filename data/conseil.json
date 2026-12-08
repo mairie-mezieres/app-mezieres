@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "maj": "2026-10-20",
+  "maj": "2026-12-08",
   "prochaine_seance": "2026-10-05",
   "depuis": "2026-04-01",
   "themes": {
@@ -36,6 +36,105 @@
     }
   },
   "seances": [
+    {
+      "id": "2026-11-30",
+      "date": "2026-11-30",
+      "document": "cr_partiel",
+      "drive_id": "1gpS36fe8i1q162BKCLMa16U_lrnrSfYy",
+      "publie": true,
+      "resume": "Adhésion aux contrats de protection sociale des agents via le Centre de gestion, mise à disposition du public de la modification n°1 du PLU, débat sur le PADD intercommunal et fin de la location payante des barnums, tables et chaises.",
+      "decisions": [
+        {
+          "id": "2026/41",
+          "num": "2026/41",
+          "theme": "mairie",
+          "titre": "Assurance statutaire du personnel via le Centre de gestion",
+          "en_clair": "La commune adhère au contrat d’assurance proposé par le Centre de gestion du Loiret, qui couvre les risques statutaires du personnel communal. Le Maire peut signer les documents nécessaires.",
+          "resultat": "adopte",
+          "unanimite": true,
+          "vote": null,
+          "montant": null
+        },
+        {
+          "id": "2026/42",
+          "num": "2026/42",
+          "theme": "mairie",
+          "titre": "Convention de prévoyance des agents",
+          "en_clair": "La commune adhère à la convention « Prévoyance » du Centre de gestion du Loiret, qui protège les agents en cas d’incapacité de travail ou d’invalidité.",
+          "resultat": "adopte",
+          "unanimite": true,
+          "vote": null,
+          "montant": null
+        },
+        {
+          "id": "2026/43",
+          "num": "2026/43",
+          "theme": "mairie",
+          "titre": "Convention de santé des agents",
+          "en_clair": "La commune adhère à la convention de protection sociale complémentaire en santé du Centre de gestion du Loiret, conclue avec la mutuelle INTERIALE.",
+          "resultat": "adopte",
+          "unanimite": true,
+          "vote": null,
+          "montant": null
+        },
+        {
+          "id": "2026/44",
+          "num": "2026/44",
+          "theme": "mairie",
+          "titre": "Participation de la commune à la santé et à la prévoyance des agents",
+          "en_clair": "La commune participe financièrement à la mutuelle santé des agents (15 € par mois et par agent) et à hauteur de 50 % de la cotisation de prévoyance. Elle accepte aussi les frais de gestion annuels facturés par le Centre de gestion.",
+          "resultat": "adopte",
+          "unanimite": true,
+          "vote": null,
+          "montant": null
+        },
+        {
+          "id": "2026/45",
+          "num": "2026/45",
+          "theme": "travaux",
+          "titre": "Modification n°1 du PLU : mise à disposition du public",
+          "en_clair": "Le dossier de modification n°1 du Plan Local d’Urbanisme sera consultable par le public du 4 janvier 2027 à 9 h au 5 février 2027 à 11 h 30.",
+          "resultat": "adopte",
+          "unanimite": true,
+          "vote": null,
+          "montant": null
+        },
+        {
+          "id": "2026/46",
+          "num": "2026/46",
+          "theme": "mairie",
+          "titre": "Débat sur le projet d’aménagement du PLUi-H-D de la CCTVL",
+          "en_clair": "Le conseil a débattu des grandes orientations du projet d’aménagement et de développement durables du plan d’urbanisme intercommunal de la communauté de communes. Il a transmis son observation : pour l’ensemble des conseillers, la cohérence correspond au territoire d’ici 2040.",
+          "resultat": "prise_acte",
+          "unanimite": true,
+          "vote": null,
+          "montant": null
+        },
+        {
+          "id": "2026/47",
+          "num": "2026/47",
+          "theme": "vie_locale",
+          "titre": "Location de barnums aux associations : encaissement",
+          "en_clair": "À compter du 30 novembre 2026, la location de barnums aux associations ne s’encaisse plus par la régie communale.",
+          "resultat": "adopte",
+          "unanimite": true,
+          "vote": null,
+          "montant": null
+        },
+        {
+          "id": "2026/48",
+          "num": "2026/48",
+          "theme": "vie_locale",
+          "titre": "Prêt de tables et chaises",
+          "en_clair": "Le prêt de tables et chaises ne donne plus lieu à un loyer. Il est conditionné à un don à une association au choix de l’emprunteur, et les encaissements sont supprimés de la régie communale.",
+          "resultat": "adopte",
+          "unanimite": false,
+          "vote": null,
+          "montant": null
+        }
+      ],
+      "decisions_maire": []
+    },
     {
       "id": "2026-10-05",
       "date": "2026-10-05",
