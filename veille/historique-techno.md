@@ -1,3 +1,18 @@
+## 2026-12-14
+- Node.js : versions de sécurité 22.24.0, 24.24.0, 26.15.0, 17 vulnérabilités dont 4 hautes, Node 20 sans correctif (9 déc 2026) — https://nodejs.org/blog/vulnerability/december-2026-security-releases
+- Chrome 159.0.8154.58, 273 correctifs dont 6 critiques (8-9 déc 2026) — https://malwarebytes.com/blog/bugs/2026/12/chrome-update-fixes-six-critical-vulnerabilities
+- CERTFR-2026-ALE-021 : Fortinet FortiManager/FortiAnalyzer exploitée (9 déc 2026) — https://www.defconlevel.com/alert/2026-12-09-cert-fr-actively-exploited-vulnerability-affects-fortinet-fortimanager-and-fortianalyzer
+- CERTFR-2026-ALE-022 : Cisco Secure Email Gateway, RCE exploitée (10 déc 2026) — https://www.defconlevel.com/alert/2026-12-10-cert-fr-alert-on-actively-exploited-remote-code-execution-vulnerability-in-cisco-secure-email-gateway
+- Gironde Numérique : intrusion sur quatre services de 734 collectivités (4 déc 2026) — https://www.banquedesterritoires.fr/gironde-numerique-et-megalis-bretagne-victimes-de-vols-de-donnees
+- Cyberattaque Quimper et son agglomération (23 nov 2026) — https://www.breizh-info.com/2026/11/25/265746/quimper-piratee-les-mairies-bretonnes-cibles-faciles-des-cybercriminels/
+- RGAA 5 : publication attendue en décembre 2026, décret début 2027 — https://www.blogdumoderateur.com/accessibilite-numerique-version-5-rgaa/
+- [reco] Appliquer la mise à jour Node.js du 9 déc (22.24.0+/24.24.0+/26.15.0+)
+- [reco] Mettre à jour Chrome 159 sur les postes d'administration
+- [reco] Vérifier auprès de la mairie et des prestataires l'exposition à Fortinet FortiManager et Cisco SEG
+- [reco] Vérifier si la mairie utilise des services d'un syndicat numérique (Gironde Numérique)
+- [reco] Suivre la publication du RGAA 5
+
+
 ## 2026-12-07
 - Node.js : nouvelles versions annoncées le 9 déc 2026 ou peu après (2 déc 2026) — https://openwall.com/lists/oss-security/2026/12/02/2
 - Chrome 158.0.8127.107/.108, 229 correctifs dont 21 critiques (1er déc 2026) — https://www.malwarebytes.com/?p=494266
@@ -146,21 +161,3 @@
 - [reco] Renforcer la sensibilisation hameçonnage/sauvegardes suite à la revendication Rinxent
 
 
-## 2026-07-27
-- Node.js security release 27 juillet 2026, sévérité HIGH (22.x/24.x/26.x) — https://nodejs.org/en/blog/vulnerability/july-2026-security-releases
-- Chrome correctif d'urgence 150.0.7871.181/182, 12 failles haute sévérité (22 juillet 2026) — https://www.malwarebytes.com/blog/bugs/2026/07/chrome-needs-another-whopper-update-to-fix-382-security-fixes
-- iOS 26.6 sorti (27 juillet 2026) — https://www.iphon.fr/post/quand-sort-ios-26-6-quelles-nouveautes
-- Anthropic Claude Opus 5 lancé, betas mid-conversation tool changes et fallback default (24 juillet 2026) — https://platform.claude.com/docs/en/release-notes/overview
-- Render.com : OIDC Anthropic/OpenAI (24 juillet), MCP OAuth (22 juillet), Bun 1.3.14 par défaut (16 juillet 2026) — https://render.com/changelog
-- Sentry : Seer GA + support GitLab (21 juillet 2026), Sentry JS 10.66.0 streaming gen_ai spans (16 juillet 2026) — https://sentry.io/changelog/seer-supports-gitlab/
-- Campagne d'attaque cPanel/WHM via dépôts GitHub compromis (12-13 juillet 2026) — https://thehackernews.com/2026/07/attackers-weaponize-github-actions.html
-- Relance de l'application citoyenne Agora, dispositif « Questions au Gouvernement » (publié 2 juillet 2026) — https://acteurspublics.fr/articles/pour-relancer-la-participation-citoyenne-le-gouvernement-ressort-agora-des-cartons/
-- Ransomware sur la mairie de Drancy, attaque constatée le 3 juillet 2026 — https://www.lejournaltoulousain.fr/ile-de-france/seine-saint-denis/cyberattaque-drancy-services-municipaux-perturbes-fuites-donnees-probables-392892/
-- Alerte CERT-FR CERTFR-2026-ALE-008 : failles critiques SharePoint activement exploitées (22 juillet 2026) — https://www.cert.ssi.gouv.fr/alerte/CERTFR-2026-ALE-008/
-- Alerte CERT-FR CERTFR-2026-ALE-007 : failles critiques WordPress, exploitation massive anticipée (20 juillet 2026) — https://www.cert.ssi.gouv.fr/alerte/CERTFR-2026-ALE-007/
-- Bulletin CERT-FR CERTFR-2026-ACT-031 (20 juillet 2026) — https://www.cert.ssi.gouv.fr/actualite/CERTFR-2026-ACT-031/
-- [reco] Vérifier immédiatement l'absence de SharePoint et WordPress vulnérables (CERT-FR ALE-007/008)
-- [reco] Mettre à jour Node.js vers les versions patchées de la publication du 27 juillet 2026
-- [reco] Tester la PWA MAT sur iOS 26.6 et avec le dernier Chrome 150 corrigé
-- [reco] S'inspirer du dispositif « Questions au Gouvernement » d'Agora pour le module Idées de MAT
-- [reco] Vérifier la procédure de sauvegarde/restauration du backend et Redis à la lumière du cas Drancy
