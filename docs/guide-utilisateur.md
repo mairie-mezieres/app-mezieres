@@ -107,6 +107,12 @@ la carte « E.Leclerc Olivet » affichait en réalité les prix du relais, depui
 Chaque station est désormais identifiée par son numéro officiel, et les deux cartes
 montrent bien les prix de leur station.
 
+**Classer par prix ou par distance.** En haut du panneau, deux boutons : « Moins cher »
+(par défaut) met en tête les stations dont le relevé est le plus récent, puis les moins
+chères ; « Plus proche » les range de la plus proche à la plus éloignée de Mézières,
+quelle que soit la date de leur relevé — l'âge reste écrit sur chaque carte. Le bandeau
+de l'accueil, lui, montre toujours la station la moins chère.
+
 **Chaque station n'affiche que son relevé le plus récent.** Les stations déclarent leurs
 prix carburant par carburant : le SP95 de l'une peut dater d'une semaine quand son gazole
 a été réévalué le matin même. Dans ce cas, seul le prix du jour est affiché — le prix

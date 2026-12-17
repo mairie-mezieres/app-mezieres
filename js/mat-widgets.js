@@ -1634,8 +1634,8 @@ function _carburantParCarburant(info) {
    qu'elle affiche : c'est elle qui trie et qui donne sa teinte à la carte,
    de sorte que ni l'une ni l'autre ne puisse être plus optimiste qu'un des
    prix montrés. Le détail par carburant, lui, est écrit dans la carte. */
-function _carburantOrdonner(d) {
-  return CARBURANT_CLES
+function _carburantOrdonner(d, tri) {
+  var lignes = CARBURANT_CLES
     .filter(function(k) { return d && d[k]; })
     .map(function(k, i) {
       var vu = _carburantAffichage(d[k]);
@@ -1656,10 +1656,26 @@ function _carburantOrdonner(d) {
       if (a.prix !== null && a.prix !== b.prix) return a.prix - b.prix;
       return a.rang - b.rang;
     });
+  // « Plus proche » : la distance seule. Qui cherche la station la plus
+  // proche n'a pas besoin qu'elle ait été relevée ce matin — sa carte dit
+  // l'âge de son relevé. Le bandeau d'accueil, lui, ne passe jamais `tri`
+  // et reste sur l'ordre « moins cher ».
+  if (tri === 'proche') lignes.sort(function(a, b) { return a.rang - b.rang; });
+  return lignes;
+}
+
+/* Tri choisi dans le panneau : 'prix' (défaut, relevé récent puis prix) ou
+   'proche' (distance seule). Gardé pour la session, pas au-delà. */
+var _carburantTri = 'prix';
+function carburantTrier(tri) {
+  _carburantTri = (tri === 'proche') ? 'proche' : 'prix';
+  var el = document.getElementById('carburant-panel-body');
+  if (el && _carburantCache) renderCarburantPanel(el, _carburantCache);
 }
 
 function renderCarburantPanel(el, d) {
-  var lignes = _carburantOrdonner(d);
+  var tri = _carburantTri;
+  var lignes = _carburantOrdonner(d, tri);
   if (!lignes.length) {
     el.innerHTML = '<p style="color:var(--muted);text-align:center">Données temporairement indisponibles.</p>';
     return;
@@ -1668,7 +1684,17 @@ function renderCarburantPanel(el, d) {
   // hors de portée des thèmes (`--leaf` est un vert foncé en palette claire
   // mais un FOND bleu nuit en thème sombre — ces prix y étaient écrits en
   // noir sur noir). Tout passe par les classes `.fuel-card*` de css/mat.css.
-  var html = '<p class="fuel-card-tri">Classées par relevé le plus récent, puis par prix croissant. Chaque station n\'affiche que son relevé le plus récent.</p>'
+  var bouton = function(val, libelle) {
+    return '<button type="button" class="fuel-tri-btn" aria-pressed="' + (tri === val) + '"'
+         + ' onclick="carburantTrier(\'' + val + '\')">' + libelle + '</button>';
+  };
+  var html = '<div class="fuel-tri" role="group" aria-label="Classer les stations">'
+           + bouton('prix', 'Moins cher') + bouton('proche', 'Plus proche') + '</div>'
+           + '<p class="fuel-card-tri">'
+           + (tri === 'proche'
+              ? 'Classées de la plus proche à la plus éloignée de Mézières, quelle que soit la date du relevé.'
+              : 'Classées par relevé le plus récent, puis par prix croissant.')
+           + ' Chaque station n\'affiche que son relevé le plus récent.</p>'
            + '<div class="fuel-card-list">';
   lignes.forEach(function(s) {
     var prix = s.carburants.map(function(c) {

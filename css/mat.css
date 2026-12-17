@@ -652,6 +652,15 @@ html.colorblind-mode .app-splash{background:linear-gradient(160deg,#1f3a5f,#2563
    la carte porte toujours « Relevé du jour », « Relevé d'hier »… en toutes
    lettres (RGAA 1.1, jamais d'information portée par la seule couleur). */
 .fuel-card-tri{ font-size:.68rem; color:var(--muted); margin:0 0 10px; text-align:center; }
+/* Choix du tri (« Moins cher » / « Plus proche »). Le bouton actif inverse
+   encre et fond des cartes : la paire est déjà mesurée dans chaque thème. */
+.fuel-tri{ display:flex; justify-content:center; gap:6px; margin:0 0 8px; }
+.fuel-tri-btn{
+  font-family:'Nunito',sans-serif; font-size:.75rem; font-weight:800;
+  min-height:32px; padding:4px 14px; border-radius:999px; cursor:pointer;
+  background:var(--fuel-card-bg); color:var(--fuel-nom-ink); border:1px solid var(--fuel-nom-ink);
+}
+.fuel-tri-btn[aria-pressed="true"]{ background:var(--fuel-nom-ink); color:var(--fuel-card-bg); }
 .fuel-card-list{ display:flex; flex-direction:column; gap:10px; }
 .fuel-card{
   background:var(--fuel-card-bg);
