@@ -710,6 +710,13 @@ sur les prix qu'elle montre. Voir ADR-0047.
   proximité (`CARBURANT_CLES`) départage les ex æquo. ⛔ Sans ce tri, la liste
   contredisait le bandeau : la station qu'il met en avant pouvait y figurer en 3ᵉ
   position.
+- **Choix du tri** (v4.131) : deux boutons `.fuel-tri-btn` (`aria-pressed`) au-dessus
+  de la liste — « Moins cher » (défaut, l'ordre ci-dessus) et « Plus proche »
+  (`_carburantOrdonner(d, 'proche')` : ordre de `CARBURANT_CLES` **seul**, quelle que
+  soit la date — qui cherche la station la plus proche accepte un relevé ancien, dont
+  la carte écrit l'âge). Choix gardé en mémoire de page (`_carburantTri`), pas au-delà.
+  ⛔ Le bandeau d'accueil appelle `_carburantOrdonner(d)` **sans** tri : il reste sur
+  « moins cher » quel que soit le choix fait dans le panneau.
 - `_carburantAge` donne l'âge en **jours de calendrier**. ⛔ Jamais
   `(now - date) / 86400000` (ADR-0031) : un relevé d'hier 23 h vaudrait 0,4 jour,
   donc « du jour ». La source unique est `matDaysUntil` (`js/mat-utils.js`), avec

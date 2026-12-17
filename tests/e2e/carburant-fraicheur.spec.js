@@ -177,6 +177,37 @@ test.describe('Panneau carburant — tri et fraîcheur', () => {
     ]);
   });
 
+  test('« Plus proche » : la distance seule, quelle que soit la date', async ({ page }) => {
+    await ouvrirPanneauCarburant(page, {
+      clery:      { label: 'Intermarché Cléry-St-André', ...releve(4, 1.659, 1.599) },
+      meung:      { label: 'Super U Meung-sur-Loire',    ...releve(0, 1.749, 1.689) },
+      olivet:     { label: 'E.Leclerc Olivet',           ...releve(0, 1.699, 1.629) },
+      beaugency:  { label: 'E.Leclerc Beaugency',        ...releve(2, 1.609, 1.549) },
+      saintpryve: { label: 'Super U Les Quinze Pierres', sp95: 1.679, gazole: 1.619, maj: null, majISO: null }
+    });
+    const noms = () => page.locator('#carburant-panel-body .fuel-card-nom').allTextContents()
+      .then((t) => t.map((x) => x.replace(/^\S+\s/, '')));
+    const prix = page.getByRole('button', { name: 'Moins cher' });
+    const proche = page.getByRole('button', { name: 'Plus proche' });
+    await expect(prix).toHaveAttribute('aria-pressed', 'true');
+
+    await proche.click();
+    await expect(proche).toHaveAttribute('aria-pressed', 'true');
+    await expect(prix).toHaveAttribute('aria-pressed', 'false');
+    expect(await noms()).toEqual([
+      'Intermarché Cléry-St-André',  // J-4, mais la plus proche
+      'Super U Meung-sur-Loire',
+      'E.Leclerc Olivet',
+      'E.Leclerc Beaugency',
+      'Super U Les Quinze Pierres'   // date inconnue : gardée à son rang
+    ]);
+    // Le bandeau d'accueil ne suit pas ce choix : il reste « moins cher ».
+    await expect(page.locator('#fuel-prices .fuel-station-name')).toContainText('Olivet');
+
+    await prix.click();
+    expect((await noms())[0]).toBe('E.Leclerc Olivet');
+  });
+
   test('l’âge du relevé est écrit, et la teinte le rappelle', async ({ page }) => {
     await ouvrirPanneauCarburant(page, {
       clery:     { label: 'Intermarché Cléry-St-André', ...releve(0, 1.719, 1.659) },

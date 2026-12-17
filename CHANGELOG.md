@@ -9,6 +9,10 @@ Format : [Keep a Changelog](https://keepachangelog.com/fr/1.0.0/).
 
 ### Ajouté
 
+- **Tri « Plus proche » du panneau carburant** (v4.131) — à côté du tri par défaut
+  (relevé le plus récent, puis prix), un bouton range les stations par distance seule
+  (`CARBURANT_CLES`), quelle que soit la date du relevé. Le bandeau d'accueil n'est
+  pas concerné.
 - **Vidéo ou son dans une actualité** (v4.130) — la mairie joint une vidéo
   (sous-titres incrustés) ou un enregistrement audio (transcription dans le texte) ;
   envoi direct signé vers Cloudinary, engagement d'accessibilité exigé par le backend,
