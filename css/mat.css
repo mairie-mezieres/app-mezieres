@@ -75,21 +75,41 @@ body.preload{overflow:hidden;background:var(--warm);}
 body.preload #app-splash{opacity:1;visibility:visible;}
 
 /* ── Splash d'ouverture ── */
-.app-splash{position:fixed;inset:0;z-index:3000;display:flex;align-items:center;justify-content:center;background:linear-gradient(160deg,var(--forest),var(--leaf));color:var(--cream);opacity:1;visibility:visible;transition:opacity .35s ease,visibility .35s ease;}
-html.theme-bleu .app-splash{background:linear-gradient(160deg,#1a3a5c,#2563eb);}
+.app-splash{position:fixed;inset:0;z-index:3000;display:flex;align-items:center;justify-content:center;overflow:hidden;background:linear-gradient(160deg,var(--forest),var(--leaf));color:var(--cream);opacity:1;visibility:visible;transition:opacity .35s ease,visibility .35s ease;}
+html.theme-bleu .app-splash{background:linear-gradient(160deg,#0f2a4a,#1a3a5c 45%,#1d4ed8);}
 html.theme-sombre .app-splash{background:linear-gradient(160deg,#111827,#1f2937);}
 html.high-contrast .app-splash{background:linear-gradient(160deg,#003319,#004d26);}
 html.colorblind-mode .app-splash{background:linear-gradient(160deg,#1f3a5f,#2563eb);}
 .app-splash.hide{opacity:0;visibility:hidden;pointer-events:none;}
-.splash-card{text-align:center;padding:24px 20px;display:flex;flex-direction:column;align-items:center;gap:10px;}
-.splash-logo{width:112px;height:112px;object-fit:contain;filter:drop-shadow(0 8px 22px rgba(0,0,0,.25));}
-.splash-title{font-family:'Grape Nuts',cursive;font-size:2rem;line-height:1.1;}
-.splash-sub{font-size:.78rem;font-weight:800;letter-spacing:.06em;color:rgba(255,255,255,.88);text-transform:uppercase;}
+/* Aurora : trois halos en dégradé radial (PAS de filter:blur, coûteux sur un
+   petit téléphone pendant le chargement) — seuls transform et opacity bougent. */
+.splash-aurora{position:absolute;width:70vmax;height:70vmax;border-radius:50%;opacity:0;pointer-events:none;will-change:transform,opacity;animation:splashAuroraIn .9s ease-out forwards,splashAuroraDrift 7s ease-in-out infinite alternate;}
+.splash-aurora-1{left:-30vmax;top:-25vmax;background:radial-gradient(circle,rgba(56,160,255,.55),rgba(56,160,255,0) 65%);}
+.splash-aurora-2{right:-32vmax;top:20%;background:radial-gradient(circle,rgba(25,195,195,.45),rgba(25,195,195,0) 65%);animation-delay:.1s,-2.5s;}
+.splash-aurora-3{left:-15vmax;bottom:-35vmax;background:radial-gradient(circle,rgba(110,200,120,.35),rgba(110,200,120,0) 65%);animation-delay:.2s,-5s;}
+.splash-card{position:relative;text-align:center;padding:24px 20px;display:flex;flex-direction:column;align-items:center;gap:10px;}
+/* Blason de la commune sur une carte blanche : même visuel que l'écran de
+   lancement du téléphone (icône du manifeste), qui s'enchaîne sans saut. */
+.splash-blason{position:relative;width:112px;height:112px;border-radius:28px;background:#fff;overflow:hidden;box-shadow:0 10px 30px rgba(0,0,0,.28);opacity:0;animation:splashReveal .7s .1s cubic-bezier(.2,.8,.2,1) forwards;}
+.splash-blason img{display:block;width:100%;height:100%;object-fit:contain;}
+.splash-blason::after{content:"";position:absolute;inset:0;background:linear-gradient(110deg,rgba(255,255,255,0) 30%,rgba(140,200,255,.75) 50%,rgba(255,255,255,0) 70%);transform:translateX(-150%);animation:splashShine .55s .5s ease-in-out forwards;}
+.splash-title{font-family:'Grape Nuts',cursive;font-size:2rem;line-height:1.1;opacity:0;animation:splashUp .5s .45s ease-out forwards;}
+.splash-sub{font-size:.78rem;font-weight:800;letter-spacing:.06em;color:rgba(255,255,255,.88);text-transform:uppercase;opacity:0;animation:splashUp .5s .6s ease-out forwards;}
 .splash-dot-wrap{display:flex;gap:6px;margin-top:4px;}
 .splash-dot{width:8px;height:8px;border-radius:50%;background:rgba(255,255,255,.7);animation:splashPulse 1s infinite ease-in-out;}
 .splash-dot:nth-child(2){animation-delay:.15s;}
 .splash-dot:nth-child(3){animation-delay:.3s;}
 @keyframes splashPulse{0%,80%,100%{transform:scale(.8);opacity:.45}40%{transform:scale(1);opacity:1}}
+@keyframes splashReveal{from{opacity:0;transform:scale(.82)}to{opacity:1;transform:none}}
+@keyframes splashShine{to{transform:translateX(150%)}}
+@keyframes splashUp{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+@keyframes splashAuroraIn{to{opacity:1}}
+@keyframes splashAuroraDrift{from{transform:translate(0,0) scale(1)}to{transform:translate(6vmax,-5vmax) scale(1.15)}}
+/* Réduire les animations : écran fixe, tout visible d'emblée. */
+@media (prefers-reduced-motion:reduce){
+  .splash-aurora,.splash-blason,.splash-title,.splash-sub{animation:none;opacity:1;}
+  .splash-blason::after{animation:none;display:none;}
+}
 
 /* ── Bannière install ── */
 #install-banner{background:linear-gradient(135deg,var(--gold),var(--amber));padding:12px 16px;padding-top:calc(12px + env(safe-area-inset-top,0px));display:flex;align-items:center;gap:10px;cursor:pointer;}

@@ -9,6 +9,12 @@ Format : [Keep a Changelog](https://keepachangelog.com/fr/1.0.0/).
 
 ### Ajouté
 
+- **Thème bleu par défaut et écran d'ouverture animé** (v4.132) — sans choix
+  enregistré, l'app s'ouvre en thème bleu (`MAT_THEME_DEFAUT`, script anti-flash) ; le
+  défaut n'est jamais écrit dans `mat_accessibility`. Manifeste et `theme-color` en bleu
+  `#1a3a5c`. Le splash montre le blason de la commune sur carte blanche (halos « aurora »
+  en `radial-gradient`, zoom + reflet, ~1 s, immobile sous `prefers-reduced-motion`).
+  `contraste-global.spec.js` mesure désormais six rendus (vert ajouté).
 - **Tri « Plus proche » du panneau carburant** (v4.131) — à côté du tri par défaut
   (relevé le plus récent, puis prix), un bouton range les stations par distance seule
   (`CARBURANT_CLES`), quelle que soit la date du relevé. Le bandeau d'accueil n'est

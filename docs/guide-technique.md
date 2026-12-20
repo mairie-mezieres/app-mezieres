@@ -975,6 +975,19 @@ service.
 `manifest.webmanifest` définit le nom, les icônes, la couleur de thème et l'orientation.  
 Vérifier la cohérence avec `<meta name="theme-color">` dans `index.html`.
 
+**Thème par défaut et écran d'ouverture (v4.132)** — le thème par défaut est **bleu** :
+`MAT_THEME_DEFAUT` (`js/mat-accessibility.js`) et le script anti-flash d'`index.html`
+(`saved.theme || 'bleu'`) doivent rester en phase. ⛔ Le défaut n'est **jamais écrit**
+dans `mat_accessibility` (`setTheme(…, false)`) : seul un choix de l'habitant l'est,
+sinon un futur changement de défaut ne lui parviendrait plus. ⚠️ Un habitant qui avait
+modifié **un autre** réglage avant la v4.132 a `theme: 'vert'` enregistré et reste en vert.
+`background_color`/`theme_color` du manifeste et `<meta name="theme-color">` sont le bleu
+`#1a3a5c` : l'écran de lancement du téléphone (icône sur `background_color`) s'enchaîne
+avec le splash `#app-splash`, qui affiche le **même blason** (`icon-192.png`) sur une
+carte blanche. Animation du splash : halos en `radial-gradient` (⛔ pas de `filter:blur`,
+coûteux pendant le chargement), seuls `transform`/`opacity` bougent, tout est fini avant
+la disparition (~1 s, `hideSplash`) ; sous `prefers-reduced-motion`, écran fixe.
+
 **Raccourcis (`shortcuts`, v4.123)** — MEL, Signalement, Météo, Agenda. ⛔ **Un raccourci
 n'est rien tant que son hash n'est pas routé** par `handleMatHashRoute` (`js/mat-core.js`) :
 `./#signal` figurait au manifeste depuis l'origine sans être routé, et le raccourci ouvrait

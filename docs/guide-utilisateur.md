@@ -497,7 +497,7 @@ Le panneau **Accessibilité & Personnalisation** (icône ♿) propose plusieurs 
 | **Contraste élevé** | Augmente le contraste des couleurs pour améliorer la lisibilité |
 | **Mode daltonien** | Adapte les couleurs pour les personnes daltoniennes |
 | **Lecture vocale** | Lit le contenu des pages à voix haute (synthèse vocale). Une fois activée, l'ouverture d'une **actualité la lit automatiquement** ; une **barre en bas de l'écran** (⏸ Pause / ⏹ Arrêter) reste accessible pendant la lecture. Un bouton **« 🔊 Écouter »** est aussi présent sur le détail (il fonctionne même sans la lecture automatique) |
-| **Thème** | Vert (défaut), Bleu, Sombre |
+| **Thème** | Bleu (défaut depuis la v4.132), Vert, Sombre — un choix enregistré est conservé |
 | **Notifications push** | Gérer vos abonnements aux notifications |
 
 Ces réglages sont sauvegardés sur votre appareil et persistent entre les visites.
