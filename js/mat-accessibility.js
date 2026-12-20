@@ -4,6 +4,9 @@
    ════════════════════════════════════════════════════════════ */
 
 const ACC_KEY = 'mat_accessibility';
+// Thème appliqué tant que l'habitant n'en a pas choisi un (v4.132 : bleu).
+// ⛔ Garder en phase avec le script anti-flash d'index.html.
+const MAT_THEME_DEFAUT = 'bleu';
 
 function loadAccessibilite() {
   // matStore.get : parse safe, removeItem auto si JSON corrompu (évite que
@@ -16,7 +19,10 @@ function loadAccessibilite() {
     if (saved.spacing)   applySpacing(true, false);
     if (saved.tts)       { _ttsEnabled = true; }
     if (saved.contextHelp === true) toggleContextHelp(true, false); else toggleContextHelp(false, false);
-    if (saved.theme)     setTheme(saved.theme);
+    // Sans choix enregistré : thème par défaut, SANS l'écrire (sinon le
+    // défaut se figerait chez l'habitant et un futur changement de défaut
+    // ne lui parviendrait plus).
+    setTheme(saved.theme || MAT_THEME_DEFAUT, !!saved.theme);
     if (saved.noHeader)  toggleNoHeader(true);
     if (saved.noWidgets) toggleNoWidgets(true);
     if (saved.colorblind) toggleColorblind(true, false);
@@ -95,7 +101,7 @@ function toggleTTS(on) {
 }
 
 // ── Thèmes de personnalisation ────────────────────────────
-function setTheme(theme) {
+function setTheme(theme, save=true) {
   const html = document.documentElement;
   html.classList.remove('theme-bleu','theme-sombre');
   if (theme !== 'vert') html.classList.add('theme-' + theme);
@@ -103,7 +109,7 @@ function setTheme(theme) {
     const btn = document.getElementById('theme-' + t);
     if (btn) { btn.classList.toggle('on', t === theme); btn.setAttribute('aria-pressed', String(t === theme)); }
   });
-  saveAccessibilite();
+  if (save) saveAccessibilite();
 }
 
 function toggleNoHeader(on) {
@@ -211,7 +217,7 @@ function resetAccessibilite() {
   _ttsEnabled = false;
   _ctxEnabled = false;
   ttsStop();
-  setTheme('vert');
+  setTheme(MAT_THEME_DEFAUT, false);
   toggleNoHeader(false);
   toggleNoWidgets(false);
   toggleColorblind(false, false);

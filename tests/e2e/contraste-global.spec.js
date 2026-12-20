@@ -192,8 +192,11 @@ test('la bannière d’installation, jamais visible en test, tient aussi le seui
 // distante. Un test à moitié déterministe est un test qui ment une fois sur
 // deux. On recharge donc la page, avec le réglage écrit dans `mat_accessibility`,
 // exactement comme un habitant qui a choisi son thème.
+// Depuis la v4.132 le rendu « par défaut » est le thème BLEU : le vert,
+// devenu un choix, est mesuré à part.
 const RENDUS = [
   ['par défaut',      {}],
+  ['thème vert',      { theme: 'vert' }],
   ['daltonisme',      { colorblind: true }],
   ['contraste élevé', { contrast: true }],
   ['thème bleu',      { theme: 'bleu' }],
@@ -210,7 +213,7 @@ async function chargerDans(page, reglages) {
   await page.waitForTimeout(600);
 }
 
-test('les 29 écrans tiennent le seuil dans les cinq rendus livrés', async ({ page }) => {
+test('les 29 écrans tiennent le seuil dans les six rendus livrés', async ({ page }) => {
   test.slow();
   const bilan = [];
   for (const [nom, reglages] of RENDUS) {
@@ -221,10 +224,11 @@ test('les 29 écrans tiennent le seuil dans les cinq rendus livrés', async ({ p
     // conclure que tout va bien.
     const actif = await page.evaluate(() => document.documentElement.className);
     const attendu = reglages.theme === 'sombre' ? 'theme-sombre'
-      : reglages.theme === 'bleu' ? 'theme-bleu'
       : reglages.colorblind ? 'colorblind-mode'
-      : reglages.contrast ? 'high-contrast' : null;
+      : reglages.contrast ? 'high-contrast'
+      : reglages.theme === 'vert' ? null : 'theme-bleu';
     if (attendu) expect(actif, `rendu « ${nom} » : la classe ${attendu} n’est pas appliquée`).toContain(attendu);
+    if (reglages.theme === 'vert') expect(actif, `rendu « ${nom} » : le thème bleu par défaut n’a pas cédé`).not.toMatch(/theme-(bleu|sombre)/);
 
     const ouverts = await page.evaluate(async () => {
       const ids = Object.keys(PLAN_OUVERTURE);
