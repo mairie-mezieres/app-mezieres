@@ -1,3 +1,15 @@
+## 2026-12-21
+- Chrome 159.0.8154.107/.108, 236 correctifs dont 22 critiques (15 déc 2026) — https://malwarebytes.com/blog/bugs/2026/12/chrome-update-fixes-236-security-flaws-22-of-them-critical
+- Chrome correctif CVE-2026-155242 (17 déc 2026) — https://www.esecurityplanet.com/threats/news-chrome-security-update-december-17-2026/
+- Cisco Secure Firewall ASA/FTD exploitée, alerte CERT-FR (17 déc 2026) — https://www.lemondeinformatique.fr/cybersecurite-conformite/pare-feu-cisco-le-cert-fr-alerte-sur-une-vulnerabilite-critique-activement-exploitee
+- Exchange Server SE CVE-2026-145693 exploitée (7 déc 2026) — https://www.defconlevel.com/alert/2026-12-07-cert-fr-microsoft-exchange-server-subscription-edition-rtm-vulnerability-under-active-exploitation
+- Windows CVE-2026-105519 exploitée (11 déc 2026) — https://www.defconlevel.com/alert/2026-12-11-vulnerability-in-microsoft-windows-11-december-2026
+- Maire-info : vigilance cyber avant les fêtes (18 déc 2026) — https://www.maire-info.com/article.php?param=31409
+- [reco] Mettre à jour Chrome 159.0.8154.107+ et correctif du 17 déc
+- [reco] Installer les mises à jour Windows de décembre
+- [reco] Interroger les prestataires sur Cisco ASA/FTD et Exchange SE
+- [reco] Rappel vigilance hameçonnage et sauvegardes pendant les fêtes
+
 ## 2026-12-14
 - Node.js : versions de sécurité 22.24.0, 24.24.0, 26.15.0, 17 vulnérabilités dont 4 hautes, Node 20 sans correctif (9 déc 2026) — https://nodejs.org/blog/vulnerability/december-2026-security-releases
 - Chrome 159.0.8154.58, 273 correctifs dont 6 critiques (8-9 déc 2026) — https://malwarebytes.com/blog/bugs/2026/12/chrome-update-fixes-six-critical-vulnerabilities
@@ -140,24 +152,5 @@
 - [reco] Tester la PWA MAT sur iOS/iPadOS 26.6.1
 - [reco] Sensibiliser les agents municipaux à la vigilance données personnelles suite au cas Gagny
 - [reco] Suivre l'entrée en application de l'article 50 de l'AI Act européen pour l'usage de Mistral AI
-
-
-## 2026-08-24
-- Attaque supply-chain npm keyv/cacheable/flat-cache/file-entry-cache, ver auto-propagé (4 août 2026, relayé CERT-FR ACT-034 le 10 août, MàJ 17 août) — https://www.cert.ssi.gouv.fr/actualite/CERTFR-2026-ACT-034/
-- Chrome 151 : correctifs critiques d'évasion de bac à sable (18-20 août 2026) — https://www.techtimes.com/articles/324984/20260819/chrome-update-patches-two-sandbox-escape-flaws-codex-security-gets-first-browser-credit.htm
-- Playwright 1.62.1, correctif de régressions (30 juillet 2026) — https://github.com/microsoft/playwright/releases/tag/v1.62.1
-- Sentry Logs, mise à jour été 2026 (11 août 2026) — https://blog.sentry.io/sentry-logs-summer-2026-roundup/
-- Anthropic : retrait de Claude Opus 4.1 (5 août 2026) — https://platform.claude.com/docs/en/about-claude/model-deprecations
-- Anthropic : fermeture du Claude API Workbench historique (17 août 2026) — https://www.techtimes.com/articles/324669/20260817/anthropic-kills-claude-workbench-today-saved-prompts-gone-api-pipelines-broken.htm
-- Mistral AI : lancement de Shieldstral, modèle de modération open-weight (5 août 2026) — https://siliconangle.com/2026/08/05/mistral-introduces-shieldstral-provide-lightweight-policy-aware-moderation-ai-models/
-- Render.com : builds accélérés de ~40 % (changement du 7 août, annoncé le 21 août 2026) — https://render.com/changelog
-- Incident de service GitHub.com, Actions/API dégradés 7h47 (17 août 2026) — https://www.githubstatus.com/
-- Cyberattaque revendiquée contre la mairie de Rinxent par le groupe Krybit, non confirmée officiellement (2 août 2026) — https://www.cyberattaque.org/mairie-de-rinxent-160-go-de-donnees-revendiques-apres-une-cyberattaque/
-- Bulletins CERT-FR CERTFR-2026-ACT-032 à 035 (27 juillet au 17 août 2026) — https://www.cert.ssi.gouv.fr/actualite/
-- [reco] Auditer les dépendances npm keyv/cacheable/flat-cache/file-entry-cache du backend et faire tourner les secrets si présentes
-- [reco] Tester la PWA MAT sur Chrome 151
-- [reco] Mettre à jour Playwright vers 1.62.1
-- [reco] Vérifier l'absence de Claude Opus 4.1 dans le code du fallback IA
-- [reco] Renforcer la sensibilisation hameçonnage/sauvegardes suite à la revendication Rinxent
 
 
