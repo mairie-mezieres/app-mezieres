@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "maj": "2026-12-08",
+  "maj": "2026-12-22",
   "prochaine_seance": "2026-10-05",
   "depuis": "2026-04-01",
   "themes": {
@@ -36,6 +36,72 @@
     }
   },
   "seances": [
+    {
+      "id": "2026-12-14",
+      "date": "2026-12-14",
+      "document": "cr_partiel",
+      "drive_id": "17tljbMLPBoPTvPrwNLfFfErIjaKaeAul",
+      "publie": true,
+      "resume": "Taxe d’aménagement portée à 5 % en 2028, astreintes financières pour les infractions à l’urbanisme, recrutements temporaires, tarifs périscolaires 2027 et autorisation de dépenses d’investissement avant le vote du budget 2027.",
+      "decisions": [
+        {
+          "id": "2026/49",
+          "num": "2026/49",
+          "theme": "travaux",
+          "titre": "Taux de la taxe d’aménagement",
+          "en_clair": "Le conseil porte la taxe d’aménagement, payée lors de constructions ou d’agrandissements, au taux de 5 % à partir du 1er janvier 2028.",
+          "resultat": "adopte",
+          "unanimite": true,
+          "vote": null,
+          "montant": null
+        },
+        {
+          "id": "2026/50",
+          "num": "2026/50",
+          "theme": "travaux",
+          "titre": "Astreintes financières pour les infractions à l’urbanisme",
+          "en_clair": "Quand des travaux sont faits sans autorisation ou ne sont pas conformes, la commune pourra appliquer une somme à payer par jour si la situation n’est pas régularisée dans un délai fixé. Les montants varient selon le type d’autorisation et la nature de l’infraction.",
+          "resultat": "adopte",
+          "unanimite": true,
+          "vote": null,
+          "montant": null
+        },
+        {
+          "id": "2026/51",
+          "num": "2026/51",
+          "theme": "mairie",
+          "titre": "Recrutements temporaires si besoin",
+          "en_clair": "Le conseil autorise le Maire à recruter, si besoin, un assistant d’animation et un assistant technique à temps non complet pour faire face à un surcroît de travail temporaire.",
+          "resultat": "adopte",
+          "unanimite": true,
+          "vote": null,
+          "montant": null
+        },
+        {
+          "id": "2026/52",
+          "num": "2026/52",
+          "theme": "ecole",
+          "titre": "Tarifs périscolaires à la rentrée 2027",
+          "en_clair": "Les tarifs du restaurant scolaire, de l’accueil périscolaire et du mercredi sont fixés pour la rentrée 2027, selon le quotient familial CAF. La demande de subvention du collège est reportée au prochain conseil.",
+          "resultat": "adopte",
+          "unanimite": true,
+          "vote": null,
+          "montant": null
+        },
+        {
+          "id": "2026/53",
+          "num": "2026/53",
+          "theme": "mairie",
+          "titre": "Dépenses d’investissement avant le vote du budget 2027",
+          "en_clair": "Du 1er janvier 2027 jusqu’au vote du budget, le Maire peut engager des dépenses d’investissement dans la limite du quart des crédits de 2026, soit 81 990,06 € au maximum.",
+          "resultat": "adopte",
+          "unanimite": true,
+          "vote": null,
+          "montant": null
+        }
+      ],
+      "decisions_maire": []
+    },
     {
       "id": "2026-11-30",
       "date": "2026-11-30",
