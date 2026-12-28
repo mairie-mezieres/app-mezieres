@@ -1,3 +1,13 @@
+## 2026-12-28
+- Node.js : correctifs 22.24.0/24.24.0/26.15.0 confirmés disponibles (mise à jour, 9 déc 2026) — https://nodejs.org/blog/vulnerability/december-2026-security-releases
+- Chrome 159.0.8154.112/.113, CVE-2026-155242 (mise à jour, 17 déc 2026) — https://malwarebytes.com/blog/bugs/2026/12/chrome-update-fixes-236-security-flaws-22-of-them-critical
+- Playwright 1.66.0 (10 déc 2026, source tierce) — https://www.testmuai.com/blog/playwright-1-66-release/
+- CERTFR-2026-ALE-018 Mitel MiCollab/MiVoice exploitée, maj 3 déc 2026 — https://ayinedjimi-consultants.fr/news/certfr-2026-ale-018-mitel-micollab-mivoice-exploitation
+- RGAA 5 : bêta annoncée en décembre, décret début 2027 (mise à jour) — https://acteurspublics.fr/articles/accessibilite-pour-rattraper-leur-retard-les-administrations-devront-corriger-les-points-bloquants-en-priorite/
+- [reco] Vérifier la version Node du backend (22.24.0+/24.24.0+/26.15.0+)
+- [reco] Confirmer et planifier Playwright 1.66
+- [reco] Vérifier l'usage de Mitel auprès de la mairie
+
 ## 2026-12-21
 - Chrome 159.0.8154.107/.108, 236 correctifs dont 22 critiques (15 déc 2026) — https://malwarebytes.com/blog/bugs/2026/12/chrome-update-fixes-236-security-flaws-22-of-them-critical
 - Chrome correctif CVE-2026-155242 (17 déc 2026) — https://www.esecurityplanet.com/threats/news-chrome-security-update-december-17-2026/
@@ -24,7 +34,6 @@
 - [reco] Vérifier si la mairie utilise des services d'un syndicat numérique (Gironde Numérique)
 - [reco] Suivre la publication du RGAA 5
 
-
 ## 2026-12-07
 - Node.js : nouvelles versions annoncées le 9 déc 2026 ou peu après (2 déc 2026) — https://openwall.com/lists/oss-security/2026/12/02/2
 - Chrome 158.0.8127.107/.108, 229 correctifs dont 21 critiques (1er déc 2026) — https://www.malwarebytes.com/?p=494266
@@ -33,13 +42,11 @@
 - [reco] Mettre à jour Chrome 158 sur les postes d'administration
 - [reco] Relayer le baromètre cyber à la mairie
 
-
 ## 2026-11-30
 - Node.js : versions corrigées 26.13.1, 24.22.3, 22.23.5, Node 20 sans correctif (mise à jour, 11 nov 2026) — https://braindetox.kr/en/posts/nodejs_security_release_2026_11.html
 - Chrome 157.0.8103.78/.79, 83 correctifs dont 5 critiques (11 nov 2026) — https://borncity.com/news/chrome-notfallupdate-google-schliesst-83-schwachstellen-fuenf-davon-kritisch/
 - [reco] Vérifier la version de Node du backend (hors Node 20)
 - [reco] Mettre à jour Chrome 157.0.8103.78+ sur les postes d'administration
-
 
 ## 2026-11-23
 - Playwright 1.65.0, Node 20 plus testé (5 nov 2026) — https://javascript.plainenglish.io/playwright-1-65-is-here-what-qa-engineers-need-to-know-before-upgrading-df96aa8be121
@@ -48,7 +55,6 @@
 - Ivanti ALE-013 : IOC ajoutés le 5 nov (mise à jour) — https://ayinedjimi-consultants.fr/news/ivanti-connect-secure-certfr-2026-ale-013
 - [reco] Passer à Playwright 1.65 et vérifier Node 22/24/26 en CI
 - [reco] Relayer les sanctions CNIL à la mairie
-
 
 ## 2026-11-16
 - Node.js : versions de sécurité 22/24/26, gravité HIGH (4-11 nov 2026) — https://www.openwall.com/lists/oss-security/2026/11/11/25
@@ -60,7 +66,6 @@
 - [reco] Vérifier qu'aucun prestataire n'utilise Ivanti Connect Secure
 - [reco] Relayer le cas Chambourcy à la mairie
 
-
 ## 2026-10-05
 - Chrome 154.0.8037.97/.98 en canal stable (1er oct 2026) — https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop.html
 - Cyberattaque Atexo et Docaposte (région Hauts-de-France), données de 700 000 personnes revendiquées (3 oct 2026) — https://france3-regions.franceinfo.fr/hauts-de-france/nord-0/la-region-hauts-de-france-victime-d-une-cyberattaque-des-noms-prenoms-adresses-electroniques-et-potentiellement-des-rib-parmi-les-donnees-volees-3427614.html
@@ -68,7 +73,6 @@
 - [reco] Mettre à jour Chrome vers 154.0.8037.97+ sur les postes d'administration MAT
 - [reco] Vérifier qu'aucun prestataire n'utilise un FortiMail vulnérable
 - [reco] Recenser les données confiées aux prestataires de MAT et leur plan de crise
-
 
 ## 2026-09-28
 - Chrome 153.0.8010.47/.48, 42 correctifs dont 3 failles critiques use-after-free (17 sept 2026) — https://cybersecuritynews.com/google-chrome-fixes-42-flaws/
@@ -85,7 +89,6 @@
 - [reco] Vérifier qu'aucun prestataire de la mairie n'utilise un boîtier Citrix NetScaler vulnérable (CERTFR-ALE-011)
 - [reco] Se renseigner sur l'offre IA managée souveraine Numspot × Mistral
 
-
 ## 2026-09-21
 - GitHub Actions : runner Ubuntu 26.04 en disponibilité générale, bascule ubuntu-latest 19 oct-19 nov 2026 (17 sept 2026) — https://github.blog/changelog/2026-09-17-ubuntu-26-generally-available-and-latest-migration/
 - Render.com : services Workflows décrits dans les Blueprints (16 sept 2026) — https://render.com/changelog
@@ -101,7 +104,6 @@
 - [reco] Anticiper la bascule ubuntu-latest vers Ubuntu 26.04 sur les workflows GitHub Actions
 - [reco] Suivre la bêta de compaction de conversation de l'API Messages Anthropic pour le fallback Claude
 
-
 ## 2026-09-14
 - Chrome 153.0.8010.36/.37, 7e zero-day V8 actif de 2026, CVE-2026-87491, 230 correctifs (8 sept 2026) — https://thehackernews.com/2026/09/chrome-v8-zero-day-exploited-in-wild.html
 - Mistral AI : levée de 3 Md€ en série D, valorisation >21 Md€, menée par Samsung (8 sept 2026) — https://techcrunch.com/2026/09/08/mistral-raises-e3b-as-sovereign-ai-becomes-big-business/
@@ -115,7 +117,6 @@
 - [reco] Relire les mesures de défense du backend MAT à la lumière du cas de Joigny
 - [reco] Relayer la consultation citoyenne « Vieillir en France » auprès des séniors avant le 20 septembre
 - [reco] Suivre l'impact de la levée de fonds Mistral sur les tarifs/capacités de l'API du chatbot MAT
-
 
 ## 2026-09-07
 - Chrome 152.0.7977.82/.83, zero-day V8 activement exploité CVE-2026-85046, ajouté au KEV CISA (3-4 sept 2026) — https://thehackernews.com/2026/09/google-releases-chrome-update-to-patch.html
@@ -133,24 +134,4 @@
 - [reco] Auditer le stockage des mots de passe côté backend/Redis de MAT suite à la fuite AMF
 - [reco] Mettre à jour Playwright vers 1.63.0
 - [reco] Vérifier le comportement de télémétrie du CLI Render (activée par défaut depuis v2.26.0)
-
-
-## 2026-08-31
-- Chrome 152 (152.0.7977.64/.65), 327 correctifs dont CVE-2026-79282 (évasion bac à sable ANGLE, critique) (26 août 2026) — https://www.malwarebytes.com/blog/bugs/2026/08/update-chrome-before-you-browse-again
-- Sentry SDK JS v11 : dataCollection remplace sendDefaultPii, collecte davantage par défaut (~28 août 2026) — https://blog.sentry.io/datacollection-control-panel/
-- Anthropic : prix Claude Sonnet 5 maintenu à 2$/10$ par MTok, hausse au 1er sept annulée (10 août 2026) — https://platform.claude.com/docs/en/release-notes/overview
-- Anthropic : SDK Python v1.0, ruptures de compatibilité (httpx→httpx2, retrait Text Completions) (20 août 2026) — https://platform.claude.com/docs/en/release-notes/overview
-- Mistral AI : lancement d'Agentic Search, recherche documentaire agentique (20 août 2026) — https://mistral.ai/news/agentic-search/
-- Mistral/AI Act : entrée en application de l'article 50 (transparence), résidence des données critère d'achat public (2 août 2026) — https://www.digitalapplied.com/blog/mistral-sovereign-ai-eu-compliance-stack-2026
-- Render.com : nouveaux plans de calcul, IDs reformatés en specs (26 août 2026) — https://render.com/changelog
-- Render.com : incident de déploiement ~1h06 (20 août 2026) — https://status.render.com/
-- iOS/iPadOS 26.6.1, correctifs de sécurité portés depuis les bêtas iOS/iPadOS 27 (17 août 2026) — https://www.macrumors.com/2026/08/10/apple-releases-ios-26-6-1/
-- Bulletin CERT-FR CERTFR-2026-ACT-036 : faille GitLab exploitée CVE-2026-19478, failles critiques SPIP (24 août 2026) — https://www.cert.ssi.gouv.fr/actualite/CERTFR-2026-ACT-036/
-- Cyberattaque à Gagny (Seine-Saint-Denis), accès non autorisé à des données personnelles d'habitants (10 août 2026) — https://www.cyberattaque.org/cyberattaque-a-gagny-la-ville-confirme-un-acces-non-autorise-a-des-donnees-personnelles/
-- [reco] Tester la PWA MAT sur Chrome 152
-- [reco] Anticiper le changement de comportement par défaut du SDK Sentry v11 (dataCollection) avant mise à jour
-- [reco] Tester la PWA MAT sur iOS/iPadOS 26.6.1
-- [reco] Sensibiliser les agents municipaux à la vigilance données personnelles suite au cas Gagny
-- [reco] Suivre l'entrée en application de l'article 50 de l'AI Act européen pour l'usage de Mistral AI
-
 
